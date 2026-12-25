@@ -1,0 +1,705 @@
+{
+ "_note": "Starting list of conference tiers, approximate: A = CORE A*/A or a field's flagship venue, B = CORE B or a strong field venue (CORE: portal.core.edu.au/conf-ranks). Most non-computing fields publish their main results in journals, so their conferences matter less here. Corrections and new fields welcome (pull request), or add your own in ~/Documents/novelty-scout/conferences.json - same format, yours wins.",
+ "conferences": [
+  {
+   "acronym": "CVPR",
+   "names": [
+    "Computer Vision and Pattern Recognition"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICCV",
+   "names": [
+    "International Conference on Computer Vision"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ECCV",
+   "names": [
+    "European Conference on Computer Vision"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "NeurIPS",
+   "names": [
+    "Neural Information Processing Systems",
+    "NIPS"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICML",
+   "names": [
+    "International Conference on Machine Learning"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICLR",
+   "names": [
+    "International Conference on Learning Representations"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "AAAI",
+   "names": [
+    "AAAI Conference on Artificial Intelligence"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "IJCAI",
+   "names": [
+    "International Joint Conference on Artificial Intelligence"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "KDD",
+   "names": [
+    "Knowledge Discovery and Data Mining"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ACL",
+   "names": [
+    "Annual Meeting of the Association for Computational Linguistics"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "EMNLP",
+   "names": [
+    "Empirical Methods in Natural Language Processing"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "MICCAI",
+   "names": [
+    "Medical Image Computing and Computer Assisted Intervention",
+    "Medical Image Computing and Computer-Assisted Intervention"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "IPMI",
+   "names": [
+    "Information Processing in Medical Imaging"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ACM MM",
+   "names": [
+    "ACM International Conference on Multimedia",
+    "ACM Multimedia"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "WACV",
+   "names": [
+    "Winter Conference on Applications of Computer Vision"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "BMVC",
+   "names": [
+    "British Machine Vision Conference"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "INTERSPEECH",
+   "names": [
+    "Interspeech",
+    "Conference of the International Speech Communication Association"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICRA",
+   "names": [
+    "International Conference on Robotics and Automation"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "IROS",
+   "names": [
+    "Intelligent Robots and Systems"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICDM",
+   "names": [
+    "International Conference on Data Mining"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "SenSys",
+   "names": [
+    "Embedded Networked Sensor Systems"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "MobiSys",
+   "names": [
+    "Mobile Systems, Applications, and Services"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "DAC",
+   "names": [
+    "Design Automation Conference"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ISBI",
+   "names": [
+    "International Symposium on Biomedical Imaging"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "MIDL",
+   "names": [
+    "Medical Imaging with Deep Learning"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "MLMI",
+   "names": [
+    "Machine Learning in Medical Imaging"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "EMBC",
+   "names": [
+    "Engineering in Medicine and Biology Society",
+    "Engineering in Medicine & Biology Society"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "BIBM",
+   "names": [
+    "Bioinformatics and Biomedicine"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ICASSP",
+   "names": [
+    "International Conference on Acoustics, Speech and Signal Processing",
+    "Acoustics, Speech, and Signal Processing"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ICIP",
+   "names": [
+    "International Conference on Image Processing"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ICPR",
+   "names": [
+    "International Conference on Pattern Recognition"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "EUSIPCO",
+   "names": [
+    "European Signal Processing Conference"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "IJCNN",
+   "names": [
+    "International Joint Conference on Neural Networks"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "CinC",
+   "names": [
+    "Computing in Cardiology"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "BioCAS",
+   "names": [
+    "Biomedical Circuits and Systems Conference"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ISCAS",
+   "names": [
+    "International Symposium on Circuits and Systems"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "SPIE Medical Imaging",
+   "names": [
+    "SPIE Medical Imaging",
+    "Medical Imaging 20"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "CHI",
+   "names": [
+    "Conference on Human Factors in Computing Systems"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "UIST",
+   "names": [
+    "User Interface Software and Technology"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "CSCW",
+   "names": [
+    "Computer-Supported Cooperative Work"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "SIGGRAPH",
+   "names": [
+    "SIGGRAPH"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "UbiComp",
+   "names": [
+    "Ubiquitous Computing",
+    "IMWUT"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "STOC",
+   "names": [
+    "Symposium on Theory of Computing"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "FOCS",
+   "names": [
+    "Foundations of Computer Science"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "SODA",
+   "names": [
+    "Symposium on Discrete Algorithms"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICALP",
+   "names": [
+    "International Colloquium on Automata, Languages"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "COLT",
+   "names": [
+    "Conference on Learning Theory"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "UAI",
+   "names": [
+    "Uncertainty in Artificial Intelligence"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "AISTATS",
+   "names": [
+    "Artificial Intelligence and Statistics"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "CoRL",
+   "names": [
+    "Conference on Robot Learning"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "RSS",
+   "names": [
+    "Robotics: Science and Systems"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICAPS",
+   "names": [
+    "Automated Planning and Scheduling"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ECAI",
+   "names": [
+    "European Conference on Artificial Intelligence"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ECML PKDD",
+   "names": [
+    "Machine Learning and Knowledge Discovery in Databases",
+    "ECML-PKDD"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "NAACL",
+   "names": [
+    "North American Chapter of the Association for Computational Linguistics"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "COLING",
+   "names": [
+    "International Conference on Computational Linguistics"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "OSDI",
+   "names": [
+    "Operating Systems Design and Implementation"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "SOSP",
+   "names": [
+    "Symposium on Operating Systems Principles"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "NSDI",
+   "names": [
+    "Networked Systems Design and Implementation"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "SIGCOMM",
+   "names": [
+    "SIGCOMM"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "MobiCom",
+   "names": [
+    "Mobile Computing and Networking"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "INFOCOM",
+   "names": [
+    "IEEE INFOCOM",
+    "Conference on Computer Communications"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ISCA",
+   "names": [
+    "International Symposium on Computer Architecture"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "MICRO",
+   "names": [
+    "International Symposium on Microarchitecture"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "HPCA",
+   "names": [
+    "High-Performance Computer Architecture"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICCAD",
+   "names": [
+    "Computer-Aided Design"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "DATE",
+   "names": [
+    "Design, Automation and Test in Europe",
+    "Design, Automation & Test in Europe"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "GLOBECOM",
+   "names": [
+    "Global Communications Conference"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ICC",
+   "names": [
+    "International Conference on Communications"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ISIT",
+   "names": [
+    "International Symposium on Information Theory"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICSE",
+   "names": [
+    "International Conference on Software Engineering"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "FSE",
+   "names": [
+    "Foundations of Software Engineering",
+    "ESEC/FSE"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ASE",
+   "names": [
+    "Automated Software Engineering"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "PLDI",
+   "names": [
+    "Programming Language Design and Implementation"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "POPL",
+   "names": [
+    "Principles of Programming Languages"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "CCS",
+   "names": [
+    "Computer and Communications Security"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "USENIX Security",
+   "names": [
+    "USENIX Security Symposium"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "IEEE S&P",
+   "names": [
+    "IEEE Symposium on Security and Privacy"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "NDSS",
+   "names": [
+    "Network and Distributed System Security"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "SIGMOD",
+   "names": [
+    "Management of Data"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "VLDB",
+   "names": [
+    "Very Large Data Bases",
+    "Proceedings of the VLDB Endowment"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ICDE",
+   "names": [
+    "International Conference on Data Engineering"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "WSDM",
+   "names": [
+    "Web Search and Data Mining"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "CIKM",
+   "names": [
+    "Information and Knowledge Management"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "RecSys",
+   "names": [
+    "Recommender Systems"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "RECOMB",
+   "names": [
+    "Research in Computational Molecular Biology"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ISMB",
+   "names": [
+    "Intelligent Systems for Molecular Biology"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "MLHC",
+   "names": [
+    "Machine Learning for Healthcare"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "CHIL",
+   "names": [
+    "Conference on Health, Inference, and Learning"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "AMIA",
+   "names": [
+    "AMIA Annual Symposium"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "CDC",
+   "names": [
+    "Conference on Decision and Control"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ACC",
+   "names": [
+    "American Control Conference"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "ECCE",
+   "names": [
+    "Energy Conversion Congress"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "IEDM",
+   "names": [
+    "International Electron Devices Meeting"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "ISSCC",
+   "names": [
+    "International Solid-State Circuits Conference"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "VLSI Symposium",
+   "names": [
+    "Symposium on VLSI Technology",
+    "Symposium on VLSI Circuits"
+   ],
+   "tier": "A"
+  },
+  {
+   "acronym": "IMS",
+   "names": [
+    "International Microwave Symposium"
+   ],
+   "tier": "B"
+  },
+  {
+   "acronym": "PVSC",
+   "names": [
+    "Photovoltaic Specialists Conference"
+   ],
+   "tier": "B"
+  }
+ ]
+}

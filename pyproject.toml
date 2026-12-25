@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novelty-scout"
+version = "0.4.0"
+description = "Search, rank, download and gap-map research papers on a topic."
+requires-python = ">=3.9"
+dependencies = []
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+pdf = ["pypdf>=3"]
+
+[project.scripts]
+novelty-scout = "novelty_scout.cli:main"
+
+[tool.setuptools]
+packages = ["novelty_scout"]
+
+[tool.setuptools.package-data]
+novelty_scout = ["data/*.json"]

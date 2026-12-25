@@ -1,0 +1,14 @@
+{
+  "name": "novelty-scout",
+  "description": "novelty-scout: a literature scout for any research field",
+  "owner": {
+    "name": "Tanvir"
+  },
+  "plugins": [
+    {
+      "name": "novelty-scout",
+      "source": "./",
+      "description": "Find, rank and collect the recent papers on any research topic"
+    }
+  ]
+}

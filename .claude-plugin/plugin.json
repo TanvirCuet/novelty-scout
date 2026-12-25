@@ -1,0 +1,8 @@
+{
+  "name": "novelty-scout",
+  "description": "Literature scout for any research field: give a topic, get recent journal, conference and preprint papers (OpenAlex, Semantic Scholar, arXiv, Europe PMC), snowballed, screened, ranked by venue quality (SCImago quartiles or an estimate, conference tiers), with open-access PDFs, a CSV and BibTeX.",
+  "version": "0.4.0",
+  "author": { "name": "Tanvir" },
+  "license": "MIT",
+  "keywords": ["literature search", "literature review", "research", "papers", "academic", "novelty", "bibtex", "open access"]
+}
