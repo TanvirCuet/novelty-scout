@@ -97,7 +97,10 @@ Don't paste keys into a chat.
   `to_download.md` with a link to open in your browser.
 - Venue quality belongs to the journal, not to each paper. A Q1 paper can still be weak.
 - A failed source is skipped, never fatal. Semantic Scholar often rate-limits without a key.
-- Only the search queries leave your computer. Your PDFs and notes stay local.
+- What leaves your computer: search queries and paper identifiers go to the databases above, and PDFs are
+  fetched from the sites that host them. If you set an email, it goes to Unpaywall with the DOIs being looked up.
+  If you use `/scout-zotero`, paper details go to your Zotero library. Claude reads titles and abstracts
+  to screen them. novelty-scout does not upload your PDFs.
 
 ## Development
 
